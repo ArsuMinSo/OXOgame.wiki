@@ -1,7 +1,6 @@
 ## Navigation
 - [[Home](./Tic‐Tac‐Toe-with-AI-(Minimax))]
 - [[Gameplay Instructions](./Gameplay-Instructions)]
-- [[AI and Minimax](./AI-and-Minimax)]
 - [[API Reference](./API-Reference)]
 
 ---
