@@ -38,9 +38,9 @@ This project is a simple implementation of the classic Tic-Tac-Toe game featurin
 
 ## Documentation
 
-- [[Gameplay Instructions](https://github.com/ArsuMinSo/OXOgame/wiki/Gameplay-Instructions)](./Gameplay-Instructions)
-- [[AI and Minimax]()](./AI-and-Minimax)
-- [[API Reference]()](./API-Reference)
+- [[Gameplay Instructions](https://github.com/ArsuMinSo/OXOgame/wiki/Gameplay-Instructions)]
+- [[AI and Minimax](https://github.com/ArsuMinSo/OXOgame/wiki/AI-and-Minimax)]
+- [[API Reference](./API-Reference)](./API-Reference)
 
 
 ---
