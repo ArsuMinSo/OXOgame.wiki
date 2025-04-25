@@ -10,6 +10,14 @@ This project is a simple implementation of the classic Tic-Tac-Toe game featurin
 
 ---
 
+## Navigation
+- [[Home](./Home)]
+- [[Gameplay Instructions](./Gameplay-Instructions)]
+- [[AI and Minimax](./AI-and-Minimax)]
+- [[API Reference](./API-Reference)](./API-Reference)
+
+---
+
 ## Features
 
 - **Minimax AI** – The computer plays optimally using the minimax algorithm.
