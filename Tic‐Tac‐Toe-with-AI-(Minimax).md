@@ -9,7 +9,7 @@ This project is a simple implementation of the classic Tic-Tac-Toe game featurin
 ---
 
 ## Navigation
-- [[Home](./Home)]
+- [[Home](./Tic‐Tac‐Toe-with-AI-(Minimax))]
 - [[Gameplay Instructions](./Gameplay-Instructions)]
 - [[AI and Minimax](./AI-and-Minimax)]
 - [[API Reference](./API-Reference)]
