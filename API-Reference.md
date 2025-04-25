@@ -4,6 +4,14 @@ This page provides detailed documentation for the classes and methods available 
 
 ---
 
+## Navigation
+- [[Home](./Tic‐Tac‐Toe-with-AI-(Minimax))]
+- [[Gameplay Instructions](./Gameplay-Instructions)]
+- [[AI and Minimax](./AI-and-Minimax)]
+- [[API Reference](./API-Reference)]
+
+---
+
 ### **Classes**
 
 ---
