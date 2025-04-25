@@ -1,5 +1,3 @@
-# Tic-Tac-Toe with AI (Minimax)
-
 Welcome to the **Tic-Tac-Toe with AI** project.  
 This project is a simple implementation of the classic Tic-Tac-Toe game featuring:
 
